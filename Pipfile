@@ -4,19 +4,21 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-pyrit = "*"
 huggingface = "*"
 ipykernel = "*"
 transformers = "*"
 torch = "*"
 accelerate = "*"
 langchain = "*"
-deepteam = "*"
 deepeval = "*"
-sentry-sdk = "*"
 openai = "*"
 garak = "*"
 python-dotenv = "*"
 ollama = "*"
+deepteam = "*"
+sentry-sdk = ">=2,<3"
+
 [requires]
 python_full_version = "3.13.13"
+
+[dev-packages]
